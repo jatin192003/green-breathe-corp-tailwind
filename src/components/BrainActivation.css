@@ -1,0 +1,411 @@
+/* Brain Activation Section - Main Container */
+.brainactivation-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+  text-align: center;
+}
+
+.brainactivation-section h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #457b2f !important;
+}
+
+.brainactivation-section .green-btn {
+  margin-top: 2rem;
+}
+
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Green Button */
+.green-btn {
+  margin-top: 20px;
+  display: inline-block;
+  background: #457b2f !important;
+  color: #ffffff !important;
+  padding: 18px 40px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid #457b2f;
+  border-radius: 6px;
+  box-shadow: 0 3px 10px rgba(79, 171, 25, 0.2);
+  cursor: pointer;
+}
+
+.green-btn:hover {
+  background: #3d8a14 !important;
+  border-color: #3d8a14;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(79, 171, 25, 0.3);
+  color: #ffffff !important;
+}
+
+/* Brain Slider Container */
+.brain-slider-container {
+  position: relative;
+  width: 100%;
+  margin: 2rem 0;
+  overflow: hidden;
+}
+
+/* Brain Slider Wrapper */
+.brain-slider-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.brain-slider-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.brain-slider-wrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.brain-slider-wrapper::-webkit-scrollbar-thumb {
+  background: #457b2f;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.brain-slider-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #3d8a14;
+}
+
+/* Brain Slider Track */
+.brain-slider-track {
+  display: flex;
+  width: max-content;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+/* Brain Slide */
+.brain-slide {
+  flex: 0 0 400px;
+  width: 400px;
+}
+
+/* Slide Image */
+.slide-image {
+  position: relative;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.slide-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+.slide-image picture {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.slide-image:hover .slide-overlay {
+  opacity: 1;
+}
+
+.slide-image:hover img {
+  transform: scale(1.05);
+}
+
+/* Slide Overlay */
+.slide-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Overlay Content */
+.overlay-content {
+  text-align: center;
+  color: white;
+  position: relative;
+  padding: 40px 20px;
+}
+
+.overlay-content::before,
+.overlay-content::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  background: white;
+}
+
+.overlay-content::before {
+  top: 0;
+  height: 30px;
+}
+
+.overlay-content::after {
+  bottom: 0;
+  height: 30px;
+}
+
+.overlay-content h3 {
+  font-size: 1.8em;
+  font-weight: 600;
+  color: white !important;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.overlay-content span {
+  font-size: 1.1em;
+  font-weight: 400;
+  display: block;
+  color: white !important;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+/* Slide Content */
+.slide-content {
+  padding: 1.5rem 0;
+  text-align: left;
+}
+
+.slide-content h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2d2d2d;
+  margin-bottom: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  display: block;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.slide-content h3:hover {
+  color: #457b2f;
+  text-decoration-color: #457b2f;
+  text-decoration-thickness: 2px;
+}
+
+.slide-content h4 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #457b2f;
+  margin-bottom: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  display: block;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.slide-content h4:hover {
+  text-decoration-color: #457b2f;
+  text-decoration-thickness: 1px;
+}
+
+.slide-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666;
+  margin: 0;
+  display: block;
+  width: 100%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.slide-content p:hover {
+  text-decoration-color: #666;
+  text-decoration-thickness: 1px;
+  color: #457b2f;
+}
+
+/* Brain Slider Navigation */
+.brain-slider-nav {
+  display: none;
+}
+
+/* Brain Navigation Buttons */
+.brain-nav-btn {
+  background: rgba(69, 123, 47, 0.9);
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5em;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.brain-nav-btn:hover {
+  background: #3d8a14;
+  transform: scale(1.1);
+}
+
+.brain-nav-btn:active {
+  transform: scale(0.95);
+}
+
+/* ============================================
+   RESPONSIVE STYLES
+   ============================================ */
+
+/* Tablet and Mobile (<= 768px) */
+@media only screen and (max-width: 768px) {
+  .brainactivation-section {
+    padding: 3rem 1rem;
+  }
+
+  .brainactivation-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .brain-slider-container {
+    padding: 0;
+    position: relative;
+  }
+
+  .brain-slider-wrapper {
+    overflow: hidden;
+    padding: 0 20px;
+  }
+
+  .brain-slider-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+
+  .brain-slider-track {
+    transition: transform 0.3s ease-in-out;
+    padding: 0;
+    gap: 20px;
+  }
+
+  .brain-slide {
+    flex: 0 0 calc(100% - 40px);
+    width: calc(100% - 40px);
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .slide-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .slide-image img,
+  .slide-image picture {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .brain-slider-nav {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: 35%;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+    padding: 0 5px;
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  .slide-content h3 {
+    font-size: 20px;
+  }
+
+  .slide-content h4 {
+    font-size: 16px;
+  }
+
+  .slide-content p {
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile (<= 480px) */
+@media only screen and (max-width: 480px) {
+  .brainactivation-section {
+    padding: 2rem 0.5rem;
+  }
+
+  .brainactivation-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .brain-slider-container {
+    padding: 0;
+  }
+
+  .brain-slider-wrapper {
+    padding: 0 15px;
+  }
+
+  .brain-slide {
+    flex: 0 0 calc(100% - 30px);
+    width: calc(100% - 30px);
+    max-width: 300px;
+  }
+
+  .brain-slider-nav {
+    padding: 0 3px;
+  }
+
+  .slide-content h3 {
+    font-size: 16px;
+  }
+
+  .slide-content h4 {
+    font-size: 14px;
+  }
+
+  .slide-content p {
+    font-size: 12px;
+  }
+}
